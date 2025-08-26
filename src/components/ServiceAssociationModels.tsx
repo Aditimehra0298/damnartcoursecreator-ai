@@ -89,7 +89,7 @@ const ServiceAssociationModels = () => {
                 <Shield className="w-8 h-8 text-white" />
               </div>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-blue-800 mb-6 leading-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold  from-blue-500 to-teal-500 mb-6 leading-tight">
               Three Distinct Service
               <span className="block bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent">
                 Association Models

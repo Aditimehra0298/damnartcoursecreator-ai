@@ -76,7 +76,7 @@ const SampleVideos = () => {
               <span className="font-semibold text-xs">AI-Enhanced Learning</span>
             </div>
             
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-blue-600 mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold  from-blue-500 to-teal-500 mb-4">
               Experience the Future of Conformity Assessment Training
             </h2>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">

@@ -10,7 +10,7 @@ const VideoCreatorTraining = () => {
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header Section */}
         <div className="text-center mb-12 sm:mb-16 lg:mb-20">
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tight text-blue-600 mb-4 sm:mb-6">
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold leading-tigh  from-blue-500 to-teal-500 mb-4 sm:mb-6">
             Research. Strategies. Create – Video Based AI Training Course Creator
           </h1>
           <p className="text-lg sm:text-xl lg:text-2xl text-gray-600 max-w-3xl mx-auto">
