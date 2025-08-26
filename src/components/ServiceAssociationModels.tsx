@@ -117,7 +117,7 @@ const ServiceAssociationModels = () => {
               >
                 {model.popular && (
                   <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                    <div className="bg-gradient-to-r from-teal-500 to-blue-500 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg animate-pulse">
+                    <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg animate-pulse">
                       Most Popular
                     </div>
                   </div>
@@ -126,7 +126,7 @@ const ServiceAssociationModels = () => {
                 <div className="p-10">
                   {/* Header */}
                   <div className="text-center mb-8">
-                    <div className={`inline-flex p-3 rounded-2xl bg-gradient-to-r ${model.color} mb-4 shadow-lg`}>
+                    <div className="inline-flex p-3 rounded-2xl bg-gradient-to-r from-blue-500 to-teal-500 mb-4 shadow-lg">
                       <model.icon className="w-8 h-8 text-white" />
                     </div>
                     <h3 className="text-2xl font-bold text-gray-900 mb-2">{model.name}</h3>
@@ -143,13 +143,15 @@ const ServiceAssociationModels = () => {
                   {/* Features */}
                   <div className="mb-8">
                     <h4 className="font-semibold text-gray-900 mb-4 flex items-center">
-                      <CheckCircle className="w-5 h-5 text-teal-600 mr-2" />
+                      <div className="w-6 h-6 bg-gradient-to-r from-blue-500 to-teal-500 rounded-full flex items-center justify-center mr-2">
+                        <CheckCircle className="w-4 h-4 text-white" />
+                      </div>
                       Key Features
                     </h4>
                     <ul className="space-y-3">
                       {model.features.map((feature, featureIndex) => (
                         <li key={featureIndex} className="flex items-start">
-                          <div className="flex-shrink-0 w-5 h-5 bg-gradient-to-r from-teal-500 to-blue-500 rounded-full flex items-center justify-center mt-0.5 mr-3">
+                          <div className="flex-shrink-0 w-5 h-5 bg-gradient-to-r from-blue-500 to-teal-500 rounded-full flex items-center justify-center mt-0.5 mr-3">
                             <CheckCircle className="w-3 h-3 text-white" />
                           </div>
                           <span className="text-sm text-gray-600 leading-relaxed">{feature}</span>
@@ -175,7 +177,7 @@ const ServiceAssociationModels = () => {
                   </div>
 
                   {/* CTA Button */}
-                  <button className={`w-full py-4 px-6 bg-gradient-to-r ${model.color} text-white font-semibold rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center group`}>
+                  <button className="w-full py-4 px-6 bg-gradient-to-r from-blue-500 to-teal-500 text-white font-semibold rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center group">
                     Get Started
                     <svg className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
