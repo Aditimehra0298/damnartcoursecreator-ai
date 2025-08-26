@@ -1,6 +1,9 @@
 import { Shield, Zap, Star, CheckCircle } from 'lucide-react';
+import { useState } from 'react';
+import HeroForm from './HeroForm';
 
 const ServiceAssociationModels = () => {
+  const [showForm, setShowForm] = useState(false);
   const models = [
     {
       name: "LITE",
@@ -177,7 +180,10 @@ const ServiceAssociationModels = () => {
                   </div>
 
                   {/* CTA Button */}
-                  <button className="w-full py-4 px-6 bg-gradient-to-r from-blue-500 to-teal-500 text-white font-semibold rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center group">
+                  <button 
+                    onClick={() => setShowForm(true)}
+                    className="w-full py-4 px-6 bg-gradient-to-r from-blue-500 to-teal-500 text-white font-semibold rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
+                  >
                     Get Started
                     <svg className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -199,7 +205,10 @@ const ServiceAssociationModels = () => {
                 the global conformity assessment landscape.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button className="bg-white text-blue-600 font-semibold py-4 px-8 rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center">
+                <button 
+                  onClick={() => setShowForm(true)}
+                  className="bg-white text-blue-600 font-semibold py-4 px-8 rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center"
+                >
                   Schedule Consultation
                   <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
@@ -210,6 +219,24 @@ const ServiceAssociationModels = () => {
           </div>
         </div>
       </div>
+
+      {/* Modal Form */}
+      {showForm && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center">
+          <div className="absolute inset-0 bg-black/60" onClick={() => setShowForm(false)}></div>
+          <div className="relative z-10 w-full max-w-3xl mx-4">
+            <div className="bg-white/10 backdrop-blur-xl rounded-2xl border border-white/20 shadow-2xl overflow-hidden">
+              <div className="flex items-center justify-between px-6 py-4 bg-gradient-to-r from-teal-600/40 to-blue-600/40 text-white">
+                <h3 className="text-xl font-semibold">Get in Touch</h3>
+                <button onClick={() => setShowForm(false)} className="text-white/90 hover:text-white text-2xl leading-none">×</button>
+              </div>
+              <div className="p-6 sm:p-8 bg-gradient-to-br from-blue-900/30 to-teal-900/30">
+                <HeroForm />
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 };
