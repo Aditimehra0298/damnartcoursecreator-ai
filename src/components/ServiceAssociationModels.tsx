@@ -83,7 +83,7 @@ const ServiceAssociationModels = () => {
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           {/* Header Section */}
-          <div className="text-center mb-16">
+          <div className="text-center mb-20">
             <div className="flex justify-center mb-6">
               <div className="p-3 bg-gradient-to-r from-blue-600 to-teal-600 rounded-2xl shadow-lg animate-pulse">
                 <Shield className="w-8 h-8 text-white" />
@@ -107,7 +107,7 @@ const ServiceAssociationModels = () => {
           </div>
 
           {/* Pricing Cards */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 -mt-10 mb-16">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-8 mb-16">
             {models.map((model, index) => (
               <div 
                 key={index}
@@ -123,7 +123,7 @@ const ServiceAssociationModels = () => {
                   </div>
                 )}
 
-                <div className="p-8">
+                <div className="p-10">
                   {/* Header */}
                   <div className="text-center mb-8">
                     <div className={`inline-flex p-3 rounded-2xl bg-gradient-to-r ${model.color} mb-4 shadow-lg`}>
