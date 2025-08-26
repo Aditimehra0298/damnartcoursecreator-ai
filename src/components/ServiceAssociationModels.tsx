@@ -142,11 +142,6 @@ const ServiceAssociationModels = () => {
                     <p className="text-gray-500 text-xs sm:text-sm leading-relaxed">{model.description}</p>
                   </div>
 
-                  {/* Price */}
-                  <div className="text-center mb-6 sm:mb-8">
-                    <div className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Contact for Pricing</div>
-                    <p className="text-xs sm:text-sm text-gray-500">Custom quote based on requirements</p>
-                  </div>
 
                   {/* Features */}
                   <div className="mb-6 sm:mb-8">
