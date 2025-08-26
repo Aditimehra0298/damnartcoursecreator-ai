@@ -18,7 +18,7 @@ const OurClients = () => {
             </div>
             
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-blue-800 mb-4">
-              <span className="bg-gradient-to-r from-teal-600 to-blue-600 bg-clip-text text-transparent">Our Valued Clients</span>
+              <span className="bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent">Our Valued Clients</span>
             </h2>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
               Trusted by leading organizations worldwide who rely on our AI-powered learning solutions for their training and development needs.

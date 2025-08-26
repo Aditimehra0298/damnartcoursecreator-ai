@@ -71,7 +71,7 @@ const Services = () => {
               </div>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-blue-800 mb-6">
-               <span className="bg-gradient-to-r from-teal-600 to-blue-600 bg-clip-text text-transparent">Our Core Approach</span>
+               <span className="bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent">Our Core Approach</span>
             </h2>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto">
               Strategic AI-powered training solutions aligned with IAF objectives, INetQI initiatives, and AIQI Consortium priorities for global quality infrastructure advancement
@@ -107,7 +107,7 @@ const Services = () => {
           {/* AI-Driven Training Methodology Grid */}
           <div className="text-center mb-12">
             <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-blue-800 mb-6">
-              <span className="bg-gradient-to-r from-teal-600 to-blue-600 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent">
                 Our Unique AI-Driven Training Methodology
               </span>
             </h3>
@@ -135,15 +135,15 @@ const Services = () => {
             </div>
 
             {/* Intelligent Assurance */}
-            <div className="group bg-gradient-to-br from-purple-50 to-pink-50 p-8 rounded-2xl border border-purple-300 hover:border-pink-400 transition-all duration-500 transform hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/20">
+            <div className="group bg-gradient-to-br from-blue-50 to-teal-50 p-8 rounded-2xl border border-blue-300 hover:border-teal-400 transition-all duration-500 transform hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/20">
               <div className="flex items-center mb-6">
-                <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-all duration-300">
+                <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-teal-500 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-all duration-300">
                   <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
                 </div>
               </div>
-              <h4 className="text-xl font-semibold text-purple-800 mb-3 group-hover:text-pink-600 transition-colors">
+              <h4 className="text-xl font-semibold text-blue-800 mb-3 group-hover:text-teal-600 transition-colors">
                 Intelligent Assurance
               </h4>
               <p className="text-gray-700 leading-relaxed">
@@ -152,15 +152,15 @@ const Services = () => {
             </div>
 
             {/* Accelerating Expertise */}
-            <div className="group bg-gradient-to-br from-orange-50 to-red-50 p-8 rounded-2xl border border-orange-300 hover:border-red-400 transition-all duration-500 transform hover:scale-105 hover:shadow-2xl hover:shadow-orange-500/20">
+            <div className="group bg-gradient-to-br from-blue-50 to-teal-50 p-8 rounded-2xl border border-blue-300 hover:border-teal-400 transition-all duration-500 transform hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/20">
               <div className="flex items-center mb-6">
-                <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-all duration-300">
+                <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-teal-500 rounded-2xl flex items-center justify-center group-hover:scale-110 transition-all duration-300">
                   <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
                   </svg>
                 </div>
               </div>
-              <h4 className="text-xl font-semibold text-orange-800 mb-3 group-hover:text-red-600 transition-colors">
+              <h4 className="text-xl font-semibold text-blue-800 mb-3 group-hover:text-teal-600 transition-colors">
                 Accelerating Expertise
               </h4>
               <p className="text-gray-700 leading-relaxed">

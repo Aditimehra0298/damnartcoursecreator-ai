@@ -77,7 +77,7 @@ const WhyChooseUs = () => {
             </div>
             
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-blue-800 mb-6">
-              Why Choose <span className="bg-gradient-to-r from-teal-600 to-blue-600 bg-clip-text text-transparent">Evoke AI, DAMNART</span>
+              Why Choose <span className="bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent">Evoke AI, DAMNART</span>
             </h2>
             <p className="text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed">
               Transform your Course Training operations with our innovative AI-powered solutions that drive efficiency, growth, and competitive advantage

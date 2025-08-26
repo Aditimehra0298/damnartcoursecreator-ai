@@ -39,7 +39,7 @@ const About = () => {
             <div>
               <div className="mb-10 text-center">
                 <h2 id="about-title" className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 text-center">
-                  About <span className="bg-gradient-to-r from-blue-600 to-teal-600 bg-clip-text text-transparent"> Evoke AI , DamnArt</span>
+                  About <span className="bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent"> Evoke AI , DamnArt</span>
                 </h2>
                 
                 {/* EVOKE.AI Description */}
