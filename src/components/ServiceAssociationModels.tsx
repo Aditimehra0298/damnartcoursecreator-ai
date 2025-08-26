@@ -17,7 +17,6 @@ const ServiceAssociationModels = () => {
         "Content refinement and modernization",
         "Professional PowerPoint presentations",
         "Animated video conversion",
-        "Enhanced visual appeal",
         "Cost-effective transformation",
         "Maintained content integrity"
       ],
@@ -37,8 +36,7 @@ const ServiceAssociationModels = () => {
       popular: true,
       features: [
         "Complete custom course development",
-        "Standard-specific training (ISO, IEC, ESG, GHG)",
-        "AI-driven excellence methodology",
+        "Standard-specific training",
         "Comprehensive video modules",
         "Robust assessment tools",
         "Your brand labelling & copyright",
