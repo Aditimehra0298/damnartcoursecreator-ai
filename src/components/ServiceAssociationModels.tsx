@@ -6,8 +6,7 @@ const ServiceAssociationModels = () => {
   const [showForm, setShowForm] = useState(false);
   const models = [
     {
-      name: "LITE",
-      subtitle: "Content Refinement & Digital Transformation",
+      name: "Content Refinement & Digital Transformation",
       description: "Perfect for organizations with existing content seeking modern delivery",
       icon: Shield,
       color: "from-blue-500 to-teal-500",
@@ -29,8 +28,7 @@ const ServiceAssociationModels = () => {
       }
     },
     {
-      name: "END TO END",
-      subtitle: "Custom Standard-Aligned Curriculum",
+      name: "Custom Standard-Aligned Curriculum",
       description: "Complete custom course development while you retain hosting control",
       icon: Zap,
       color: "from-teal-500 to-green-500",
@@ -53,8 +51,7 @@ const ServiceAssociationModels = () => {
       }
     },
     {
-      name: "PREMIUM",
-      subtitle: "Full-Service E-Learning & Hosted Delivery",
+      name: "Full-Service E-Learning & Hosted Delivery",
       description: "Complete turnkey solution with managed hosting and ongoing support",
       icon: Star,
       color: "from-green-500 to-emerald-500",
@@ -149,7 +146,6 @@ const ServiceAssociationModels = () => {
                       <model.icon className="w-8 h-8 text-white" />
                     </div>
                     <h3 className="text-2xl font-bold text-gray-900 mb-2">{model.name}</h3>
-                    <p className="text-sm font-semibold text-gray-600 mb-3">{model.subtitle}</p>
                     <p className="text-gray-500 text-sm leading-relaxed">{model.description}</p>
                   </div>
 
