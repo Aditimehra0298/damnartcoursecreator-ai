@@ -35,7 +35,7 @@ const Hero = () => {
         </div>
       </div>
       
-        <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold from-blue-500 to-teal-500 text-white mb-6 leading-tight">
+        <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent mb-6 leading-tight">
         Building Global Trust in Conformity Assessment Training with AI-Driven Excellence
         </h1>
         
