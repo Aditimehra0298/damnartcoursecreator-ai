@@ -40,7 +40,6 @@ const ServiceAssociationModels = () => {
         "Comprehensive video modules",
         "Robust assessment tools",
         "Your brand labelling & copyright",
-        "Alignment with IAF objectives"
       ],
       roles: {
         yourRole: "Specify standards and learning objectives (ISO 9001, ISO 14001, etc.)",
@@ -58,14 +57,10 @@ const ServiceAssociationModels = () => {
       premium: true,
       features: [
         "Complete course development & hosting",
-        "DamnArt proprietary LMS",
-        "Progress & reporting dashboard",
         "Online assessment examinations",
         "Downloadable training certificates",
         "Blockchain certificate verification",
-        "Anti-fraud protection",
-        "24/7 managed hosting",
-        "Real-time analytics"
+        "Real-time analytics & dashboard"
       ],
       roles: {
         yourRole: "Specify conformity standards for training courses",
