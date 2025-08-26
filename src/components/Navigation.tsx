@@ -19,7 +19,7 @@ const Navigation = () => {
     { name: 'Learning Reinvented', href: '#learning-reinvented' },
     { name: 'Our Approach', href: '#services' },
     { name: 'Our Clients', href: '#our-clients' },
-    {name: 'Plan', href: '#service-models' },
+    {name: 'Service Plans', href: '#service-models' },
     { name: 'Why Choose Us', href: '#why-choose-us' },
     { name: 'Contact', href: '#contact' },
 
