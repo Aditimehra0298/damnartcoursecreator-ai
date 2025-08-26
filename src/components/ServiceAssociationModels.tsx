@@ -13,6 +13,7 @@ const ServiceAssociationModels = () => {
       color: "from-blue-500 to-teal-500",
       bgColor: "from-blue-50 to-teal-50",
       borderColor: "border-blue-200",
+      basic: true,
       features: [
         "Content refinement and modernization",
         "Professional PowerPoint presentations",
@@ -59,6 +60,7 @@ const ServiceAssociationModels = () => {
       color: "from-green-500 to-emerald-500",
       bgColor: "from-green-50 to-emerald-50",
       borderColor: "border-green-200",
+      premium: true,
       features: [
         "Complete course development & hosting",
         "DamnArt proprietary LMS",
@@ -122,6 +124,20 @@ const ServiceAssociationModels = () => {
                   <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
                     <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg animate-pulse">
                       Most Popular
+                    </div>
+                  </div>
+                )}
+                {model.basic && (
+                  <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                    <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg animate-pulse">
+                      Basic
+                    </div>
+                  </div>
+                )}
+                {model.premium && (
+                  <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                    <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg animate-pulse">
+                      Premium
                     </div>
                   </div>
                 )}
