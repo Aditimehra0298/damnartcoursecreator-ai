@@ -205,9 +205,6 @@ const ServiceAssociationModels = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                   </svg>
                 </button>
-                <button className="border-2 border-white text-white font-semibold py-4 px-8 rounded-xl hover:bg-white hover:text-blue-600 transition-all duration-300">
-                  View Case Studies
-                </button>
               </div>
             </div>
           </div>
