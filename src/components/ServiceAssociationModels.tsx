@@ -42,9 +42,9 @@ const ServiceAssociationModels = () => {
         "Your brand labelling & copyright",
       ],
       roles: {
-        yourRole: "Specify standards and learning objectives (ISO 9001, ISO 14001, etc.)",
+        yourRole: "Specify standards and learning objectives .",
         damnartRole: "Full course design with proprietary pedagogy, branded development",
-        advantage: "Expert standard-specific content supporting global certificate acceptance"
+        advantage: "End To End Expert standard-specific Branded Training on your LMS"
       }
     },
     {
@@ -63,9 +63,9 @@ const ServiceAssociationModels = () => {
         "Real-time analytics & dashboard"
       ],
       roles: {
-        yourRole: "Specify conformity standards for training courses",
+        yourRole: "Specify Conformity Standards for training course",
         damnartRole: "Full development, hosting, LMS management, certificate issuance",
-        advantage: "Blockchain verification combats fraud, ensures global trust"
+        advantage: "End To End E-Learning Course Development Solution with LMS Hosting."
       }
     }
   ];
@@ -189,7 +189,7 @@ const ServiceAssociationModels = () => {
                     onClick={() => setShowForm(true)}
                     className="w-full py-3 sm:py-4 px-4 sm:px-6 bg-gradient-to-r from-blue-500 to-teal-500 text-white text-sm sm:text-base font-semibold rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
                   >
-                    Get Started
+                    Get a Quote
                     <svg className="w-4 h-4 sm:w-5 sm:h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                     </svg>
