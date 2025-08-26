@@ -85,31 +85,31 @@ const ServiceAssociationModels = () => {
       <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
           {/* Header Section */}
-          <div className="text-center mb-20">
-            <div className="flex justify-center mb-6">
-              <div className="p-3 bg-gradient-to-r from-blue-600 to-teal-600 rounded-2xl shadow-lg animate-pulse">
-                <Shield className="w-8 h-8 text-white" />
+          <div className="text-center mb-16 sm:mb-20">
+            <div className="flex justify-center mb-4 sm:mb-6">
+              <div className="p-2 sm:p-3 bg-gradient-to-r from-blue-600 to-teal-600 rounded-2xl shadow-lg animate-pulse">
+                <Shield className="w-6 h-6 sm:w-8 sm:h-8 text-white" />
               </div>
             </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent mb-6 leading-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent mb-4 sm:mb-6 leading-tight">
               Three Distinct Service
               <span className="block bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent">
                 Association Models
               </span>
             </h2>
-            <p className="text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed mb-8">
+            <p className="text-base sm:text-lg text-gray-700 max-w-3xl mx-auto leading-relaxed mb-6 sm:mb-8 px-4">
               Allowing Accreditation and Certification Bodies to choose the partnership model 
               that best fits their strategic and operational needs
             </p>
-            <div className="flex items-center justify-center space-x-2 text-sm text-gray-500">
-              <CheckCircle className="w-4 h-4" />
+            <div className="flex items-center justify-center space-x-2 text-xs sm:text-sm text-gray-500 px-4">
+              <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" />
               <span>Trusted by leading certification bodies worldwide</span>
-              <CheckCircle className="w-4 h-4" />
+              <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" />
             </div>
           </div>
 
           {/* Pricing Cards */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-8 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 mt-8 mb-16">
             {models.map((model, index) => (
               <div 
                 key={index}
@@ -119,85 +119,85 @@ const ServiceAssociationModels = () => {
               >
                 {model.popular && (
                   <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                    <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg animate-pulse">
+                    <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-4 sm:px-6 py-2 rounded-full text-xs sm:text-sm font-semibold shadow-lg animate-pulse">
                       Most Popular
                     </div>
                   </div>
                 )}
                 {model.basic && (
                   <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                    <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg animate-pulse">
+                    <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-4 sm:px-6 py-2 rounded-full text-xs sm:text-sm font-semibold shadow-lg animate-pulse">
                       Basic
                     </div>
                   </div>
                 )}
                 {model.premium && (
                   <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                    <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg animate-pulse">
+                    <div className="bg-gradient-to-r from-blue-500 to-teal-500 text-white px-4 sm:px-6 py-2 rounded-full text-xs sm:text-sm font-semibold shadow-lg animate-pulse">
                       Premium
                     </div>
                   </div>
                 )}
 
-                <div className="p-10">
+                <div className="p-4 sm:p-6 lg:p-10">
                   {/* Header */}
-                  <div className="text-center mb-8">
-                    <div className="inline-flex p-3 rounded-2xl bg-gradient-to-r from-blue-500 to-teal-500 mb-4 shadow-lg">
-                      <model.icon className="w-8 h-8 text-white" />
+                  <div className="text-center mb-6 sm:mb-8">
+                    <div className="inline-flex p-2 sm:p-3 rounded-2xl bg-gradient-to-r from-blue-500 to-teal-500 mb-3 sm:mb-4 shadow-lg">
+                      <model.icon className="w-6 h-6 sm:w-8 sm:h-8 text-white" />
                     </div>
-                    <h3 className="text-2xl font-bold text-gray-900 mb-2">{model.name}</h3>
-                    <p className="text-gray-500 text-sm leading-relaxed">{model.description}</p>
+                    <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2">{model.name}</h3>
+                    <p className="text-gray-500 text-xs sm:text-sm leading-relaxed">{model.description}</p>
                   </div>
 
                   {/* Price */}
-                  <div className="text-center mb-8">
-                    <div className="text-3xl font-bold text-gray-900 mb-2">Contact for Pricing</div>
-                    <p className="text-sm text-gray-500">Custom quote based on requirements</p>
+                  <div className="text-center mb-6 sm:mb-8">
+                    <div className="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Contact for Pricing</div>
+                    <p className="text-xs sm:text-sm text-gray-500">Custom quote based on requirements</p>
                   </div>
 
                   {/* Features */}
-                  <div className="mb-8">
-                    <h4 className="font-semibold text-gray-900 mb-4 flex items-center">
-                      <div className="w-6 h-6 bg-gradient-to-r from-blue-500 to-teal-500 rounded-full flex items-center justify-center mr-2">
-                        <CheckCircle className="w-4 h-4 text-white" />
+                  <div className="mb-6 sm:mb-8">
+                    <h4 className="font-semibold text-gray-900 mb-3 sm:mb-4 flex items-center text-sm sm:text-base">
+                      <div className="w-5 h-5 sm:w-6 sm:h-6 bg-gradient-to-r from-blue-500 to-teal-500 rounded-full flex items-center justify-center mr-2">
+                        <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4 text-white" />
                       </div>
                       Key Features
                     </h4>
-                    <ul className="space-y-3">
+                    <ul className="space-y-2 sm:space-y-3">
                       {model.features.map((feature, featureIndex) => (
                         <li key={featureIndex} className="flex items-start">
-                          <div className="flex-shrink-0 w-5 h-5 bg-gradient-to-r from-blue-500 to-teal-500 rounded-full flex items-center justify-center mt-0.5 mr-3">
-                            <CheckCircle className="w-3 h-3 text-white" />
+                          <div className="flex-shrink-0 w-4 h-4 sm:w-5 sm:h-5 bg-gradient-to-r from-blue-500 to-teal-500 rounded-full flex items-center justify-center mt-0.5 mr-2 sm:mr-3">
+                            <CheckCircle className="w-2 h-2 sm:w-3 sm:h-3 text-white" />
                           </div>
-                          <span className="text-sm text-gray-600 leading-relaxed">{feature}</span>
+                          <span className="text-xs sm:text-sm text-gray-600 leading-relaxed">{feature}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
 
                   {/* Roles & Benefits */}
-                  <div className="space-y-6 mb-8">
-                    <div className="p-4 bg-gray-50 rounded-xl">
-                      <h5 className="font-semibold text-gray-900 mb-2 text-sm">Your Role:</h5>
-                      <p className="text-sm text-gray-600 leading-relaxed">{model.roles.yourRole}</p>
+                  <div className="space-y-4 sm:space-y-6 mb-6 sm:mb-8">
+                    <div className="p-3 sm:p-4 bg-gray-50 rounded-xl">
+                      <h5 className="font-semibold text-gray-900 mb-1 sm:mb-2 text-xs sm:text-sm">Your Role:</h5>
+                      <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{model.roles.yourRole}</p>
                     </div>
-                    <div className="p-4 bg-blue-50 rounded-xl">
-                      <h5 className="font-semibold text-gray-900 mb-2 text-sm">DamnArt's Role:</h5>
-                      <p className="text-sm text-gray-600 leading-relaxed">{model.roles.damnartRole}</p>
+                    <div className="p-3 sm:p-4 bg-blue-50 rounded-xl">
+                      <h5 className="font-semibold text-gray-900 mb-1 sm:mb-2 text-xs sm:text-sm">DamnArt's Role:</h5>
+                      <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{model.roles.damnartRole}</p>
                     </div>
-                    <div className="p-4 bg-teal-50 rounded-xl">
-                      <h5 className="font-semibold text-gray-900 mb-2 text-sm">Key Advantage:</h5>
-                      <p className="text-sm text-gray-600 leading-relaxed">{model.roles.advantage}</p>
+                    <div className="p-3 sm:p-4 bg-teal-50 rounded-xl">
+                      <h5 className="font-semibold text-gray-900 mb-1 sm:mb-2 text-xs sm:text-sm">Key Advantage:</h5>
+                      <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{model.roles.advantage}</p>
                     </div>
                   </div>
 
                   {/* CTA Button */}
                   <button 
                     onClick={() => setShowForm(true)}
-                    className="w-full py-4 px-6 bg-gradient-to-r from-blue-500 to-teal-500 text-white font-semibold rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
+                    className="w-full py-3 sm:py-4 px-4 sm:px-6 bg-gradient-to-r from-blue-500 to-teal-500 text-white text-sm sm:text-base font-semibold rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center group"
                   >
                     Get Started
-                    <svg className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-4 h-4 sm:w-5 sm:h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                     </svg>
                   </button>
@@ -207,22 +207,22 @@ const ServiceAssociationModels = () => {
           </div>
 
           {/* Bottom CTA Section */}
-          <div className="bg-gradient-to-r from-blue-600 to-teal-600 py-16 rounded-3xl">
+          <div className="bg-gradient-to-r from-blue-600 to-teal-600 py-12 sm:py-16 rounded-3xl mx-4 sm:mx-0">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-              <h3 className="text-3xl font-bold text-white mb-6">
+              <h3 className="text-2xl sm:text-3xl font-bold text-white mb-4 sm:mb-6">
                 Ready to Build the Infrastructure of Trust?
               </h3>
-              <p className="text-xl text-blue-100 mb-8 leading-relaxed">
+              <p className="text-lg sm:text-xl text-blue-100 mb-6 sm:mb-8 leading-relaxed">
                 Connect with us to explore how DamnArt can become your trusted partner in 
                 the global conformity assessment landscape.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <button 
                   onClick={() => setShowForm(true)}
-                  className="bg-white text-blue-600 font-semibold py-4 px-8 rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center"
+                  className="bg-white text-blue-600 font-semibold py-3 sm:py-4 px-6 sm:px-8 rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center text-sm sm:text-base"
                 >
                   Schedule Consultation
-                  <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-4 h-4 sm:w-5 sm:h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                   </svg>
                 </button>
