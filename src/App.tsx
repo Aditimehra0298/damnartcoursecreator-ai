@@ -8,6 +8,7 @@ import LearningReinvented from './components/LearningReinvented';
 import VideoCreatorTraining from './components/VideoCreatorTraining';
 import Services from './components/Services';
 import OurClients from './components/OurClients';
+import ServiceAssociationModels from './components/ServiceAssociationModels';
 import WhyChooseUs from './components/WhyChooseUs';
 import Footer from './components/Footer';
 
@@ -38,6 +39,7 @@ function App() {
       <VideoCreatorTraining />
       <Services />
       <OurClients />
+      <ServiceAssociationModels />
       <WhyChooseUs />
       <Footer />
       

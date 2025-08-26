@@ -1,0 +1,218 @@
+import { Shield, Zap, Star, CheckCircle } from 'lucide-react';
+
+const ServiceAssociationModels = () => {
+  const models = [
+    {
+      name: "LITE",
+      subtitle: "Content Refinement & Digital Transformation",
+      description: "Perfect for organizations with existing content seeking modern delivery",
+      icon: Shield,
+      color: "from-blue-500 to-cyan-600",
+      bgColor: "from-blue-50 to-cyan-50",
+      borderColor: "border-blue-200",
+      features: [
+        "Content refinement and modernization",
+        "Professional PowerPoint presentations",
+        "Animated video conversion",
+        "Enhanced visual appeal",
+        "Cost-effective transformation",
+        "Maintained content integrity"
+      ],
+      roles: {
+        yourRole: "Provide existing content, knowledge, guidelines, and raw materials",
+        damnartRole: "AI-driven design, professional PPT development, animated video creation",
+        advantage: "Lite on engagement and price - accessible initial content modernization"
+      }
+    },
+    {
+      name: "END TO END",
+      subtitle: "Custom Standard-Aligned Curriculum",
+      description: "Complete custom course development while you retain hosting control",
+      icon: Zap,
+      color: "from-purple-500 to-pink-600",
+      bgColor: "from-purple-50 to-pink-50",
+      borderColor: "border-purple-200",
+      popular: true,
+      features: [
+        "Complete custom course development",
+        "Standard-specific training (ISO, IEC, ESG, GHG)",
+        "AI-driven excellence methodology",
+        "Comprehensive video modules",
+        "Robust assessment tools",
+        "Your brand labelling & copyright",
+        "Alignment with IAF objectives"
+      ],
+      roles: {
+        yourRole: "Specify standards and learning objectives (ISO 9001, ISO 14001, etc.)",
+        damnartRole: "Full course design with proprietary pedagogy, branded development",
+        advantage: "Expert standard-specific content supporting global certificate acceptance"
+      }
+    },
+    {
+      name: "PREMIUM",
+      subtitle: "Full-Service E-Learning & Hosted Delivery",
+      description: "Complete turnkey solution with managed hosting and ongoing support",
+      icon: Star,
+      color: "from-amber-500 to-orange-600",
+      bgColor: "from-amber-50 to-orange-50",
+      borderColor: "border-amber-200",
+      features: [
+        "Complete course development & hosting",
+        "DamnArt proprietary LMS",
+        "Progress & reporting dashboard",
+        "Online assessment examinations",
+        "Downloadable training certificates",
+        "Blockchain certificate verification",
+        "Anti-fraud protection",
+        "24/7 managed hosting",
+        "Real-time analytics"
+      ],
+      roles: {
+        yourRole: "Specify conformity standards for training courses",
+        damnartRole: "Full development, hosting, LMS management, certificate issuance",
+        advantage: "Blockchain verification combats fraud, ensures global trust"
+      }
+    }
+  ];
+
+  return (
+    <section id="service-models" className="relative overflow-hidden py-20 bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50">
+      {/* Background pattern overlay */}
+      <div className="absolute inset-0 bg-gradient-to-r from-blue-600/5 to-purple-600/5"></div>
+      
+      <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
+          {/* Header Section */}
+          <div className="text-center mb-16">
+            <div className="flex justify-center mb-6">
+              <div className="p-3 bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl shadow-lg animate-pulse">
+                <Shield className="w-8 h-8 text-white" />
+              </div>
+            </div>
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+              Three Distinct Service
+              <span className="block bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                Association Models
+              </span>
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
+              Allowing Accreditation and Certification Bodies to choose the partnership model 
+              that best fits their strategic and operational needs
+            </p>
+            <div className="flex items-center justify-center space-x-2 text-sm text-gray-500">
+              <CheckCircle className="w-4 h-4" />
+              <span>Trusted by leading certification bodies worldwide</span>
+              <CheckCircle className="w-4 h-4" />
+            </div>
+          </div>
+
+          {/* Pricing Cards */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 -mt-10 mb-16">
+            {models.map((model, index) => (
+              <div 
+                key={index}
+                className={`relative bg-white rounded-3xl shadow-xl transition-all duration-300 transform hover:scale-105 hover:shadow-2xl ${
+                  model.popular ? 'scale-105 ring-2 ring-purple-200' : ''
+                }`}
+              >
+                {model.popular && (
+                  <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                    <div className="bg-gradient-to-r from-purple-500 to-pink-600 text-white px-6 py-2 rounded-full text-sm font-semibold shadow-lg animate-pulse">
+                      Most Popular
+                    </div>
+                  </div>
+                )}
+
+                <div className="p-8">
+                  {/* Header */}
+                  <div className="text-center mb-8">
+                    <div className={`inline-flex p-3 rounded-2xl bg-gradient-to-r ${model.color} mb-4 shadow-lg`}>
+                      <model.icon className="w-8 h-8 text-white" />
+                    </div>
+                    <h3 className="text-2xl font-bold text-gray-900 mb-2">{model.name}</h3>
+                    <p className="text-sm font-semibold text-gray-600 mb-3">{model.subtitle}</p>
+                    <p className="text-gray-500 text-sm leading-relaxed">{model.description}</p>
+                  </div>
+
+                  {/* Price */}
+                  <div className="text-center mb-8">
+                    <div className="text-3xl font-bold text-gray-900 mb-2">Contact for Pricing</div>
+                    <p className="text-sm text-gray-500">Custom quote based on requirements</p>
+                  </div>
+
+                  {/* Features */}
+                  <div className="mb-8">
+                    <h4 className="font-semibold text-gray-900 mb-4 flex items-center">
+                      <CheckCircle className="w-5 h-5 text-green-500 mr-2" />
+                      Key Features
+                    </h4>
+                    <ul className="space-y-3">
+                      {model.features.map((feature, featureIndex) => (
+                        <li key={featureIndex} className="flex items-start">
+                          <div className="flex-shrink-0 w-5 h-5 bg-gradient-to-r from-green-500 to-emerald-600 rounded-full flex items-center justify-center mt-0.5 mr-3">
+                            <CheckCircle className="w-3 h-3 text-white" />
+                          </div>
+                          <span className="text-sm text-gray-600 leading-relaxed">{feature}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  {/* Roles & Benefits */}
+                  <div className="space-y-6 mb-8">
+                    <div className="p-4 bg-gray-50 rounded-xl">
+                      <h5 className="font-semibold text-gray-900 mb-2 text-sm">Your Role:</h5>
+                      <p className="text-sm text-gray-600 leading-relaxed">{model.roles.yourRole}</p>
+                    </div>
+                    <div className="p-4 bg-blue-50 rounded-xl">
+                      <h5 className="font-semibold text-gray-900 mb-2 text-sm">DamnArt's Role:</h5>
+                      <p className="text-sm text-gray-600 leading-relaxed">{model.roles.damnartRole}</p>
+                    </div>
+                    <div className="p-4 bg-green-50 rounded-xl">
+                      <h5 className="font-semibold text-gray-900 mb-2 text-sm">Key Advantage:</h5>
+                      <p className="text-sm text-gray-600 leading-relaxed">{model.roles.advantage}</p>
+                    </div>
+                  </div>
+
+                  {/* CTA Button */}
+                  <button className={`w-full py-4 px-6 bg-gradient-to-r ${model.color} text-white font-semibold rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center group`}>
+                    Get Started
+                    <svg className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Bottom CTA Section */}
+          <div className="bg-gradient-to-r from-blue-600 to-purple-600 py-16 rounded-3xl">
+            <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+              <h3 className="text-3xl font-bold text-white mb-6">
+                Ready to Build the Infrastructure of Trust?
+              </h3>
+              <p className="text-xl text-blue-100 mb-8 leading-relaxed">
+                Connect with us to explore how DamnArt can become your trusted partner in 
+                the global conformity assessment landscape.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <button className="bg-white text-blue-600 font-semibold py-4 px-8 rounded-xl hover:shadow-lg transition-all duration-300 flex items-center justify-center">
+                  Schedule Consultation
+                  <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                  </svg>
+                </button>
+                <button className="border-2 border-white text-white font-semibold py-4 px-8 rounded-xl hover:bg-white hover:text-blue-600 transition-all duration-300">
+                  View Case Studies
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default ServiceAssociationModels;
