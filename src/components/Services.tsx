@@ -104,35 +104,6 @@ const Services = () => {
             ))}
           </div>
 
-          {/* Featured Video Section */}
-          <div className="text-center mb-16">
-            <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-blue-800 mb-6">
-              <span className="bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent">
-                Experience Our Training in Action
-              </span>
-            </h3>
-            <p className="text-lg text-gray-700 max-w-3xl mx-auto mb-8">
-              Watch how our AI-driven training methodology transforms complex standards into engaging learning experiences
-            </p>
-            <div className="max-w-4xl mx-auto">
-              <div className="relative bg-white/80 backdrop-blur-sm rounded-2xl border border-blue-200 shadow-xl overflow-hidden">
-                <video
-                  src="/Module 1.mp4"
-                  controls
-                  className="w-full h-auto rounded-2xl"
-                  poster="/l7.png"
-                >
-                  <source src="/Module 1.mp4" type="video/mp4" />
-                  Your browser does not support the video tag.
-                </video>
-                <div className="p-6 bg-gradient-to-r from-blue-50 to-teal-50">
-                  <h4 className="text-xl font-semibold text-blue-800 mb-2">Module 1: Introduction to Conformity Assessment</h4>
-                  <p className="text-gray-600">A comprehensive overview of our AI-enhanced training approach</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
           {/* AI-Driven Training Methodology Grid */}
           <div className="text-center mb-12">
             <h3 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-blue-800 mb-6">
