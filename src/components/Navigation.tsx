@@ -19,7 +19,7 @@ const Navigation = () => {
     { name: 'Learning Reinvented', href: '#learning-reinvented' },
     { name: 'Our Approach', href: '#services' },
     { name: 'Our Clients', href: '#our-clients' },
-    {name: 'Plan', href: '#Service-Association-Models' },
+    {name: 'Plan', href: '#service-models' },
     { name: 'Why Choose Us', href: '#why-choose-us' },
     { name: 'Contact', href: '#contact' },
 
@@ -56,9 +56,14 @@ const Navigation = () => {
                 }`}
                 onClick={(e) => {
                   e.preventDefault();
-                  const element = document.querySelector(item.href);
+                  const element = document.querySelector(item.href) as HTMLElement;
                   if (element) {
-                    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    const offset = 100; // Offset for fixed navigation
+                    const elementPosition = element.offsetTop - offset;
+                    window.scrollTo({
+                      top: elementPosition,
+                      behavior: 'smooth'
+                    });
                   }
                 }}
               >
@@ -95,10 +100,15 @@ const Navigation = () => {
                   className="block px-4 py-2 text-gray-800 hover:text-blue-600 hover:bg-blue-50 font-semibold rounded-lg transition-all duration-200 border border-transparent hover:border-blue-200"
                   onClick={() => {
                     setIsMobileMenuOpen(false);
-                    // Smooth scroll to section
-                    const element = document.querySelector(item.href);
+                    // Smooth scroll to section with offset
+                    const element = document.querySelector(item.href) as HTMLElement;
                     if (element) {
-                      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                      const offset = 100; // Offset for fixed navigation
+                      const elementPosition = element.offsetTop - offset;
+                      window.scrollTo({
+                        top: elementPosition,
+                        behavior: 'smooth'
+                      });
                     }
                   }}
                 >
