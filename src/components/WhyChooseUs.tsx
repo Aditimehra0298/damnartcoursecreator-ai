@@ -1,14 +1,5 @@
 import React, { useState } from 'react';
-import { 
-  Award, 
-  Globe, 
-  RefreshCw,
-  Building,
-  Phone,
-  Star,
-  TrendingUp,
-  Users
-} from 'lucide-react';
+import { CheckCircle, Star, Zap, Shield, Users, Award, Clock, BookOpen, TrendingUp, Headphones } from 'lucide-react';
 import HeroForm from './HeroForm';
 
 const WhyChooseUs = () => {
@@ -16,7 +7,7 @@ const WhyChooseUs = () => {
 
   const stats = [
     { number: "1,500+", label: "Expert Employees", icon: Users },
-    { number: "40+", label: "Global Presence", icon: Globe },
+    { number: "40+", label: "Global Presence", icon: Headphones },
     { number: "80%", label: "Cloud Infrastructure", icon: TrendingUp },
     { number: "12+", label: "Years Experience", icon: Award }
   ];
@@ -119,7 +110,7 @@ const WhyChooseUs = () => {
               
               <div className="group bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-blue-200 hover:border-teal-500/50 transition-all duration-500 transform hover:scale-105 shadow-lg hover:shadow-xl">
                 <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                  <RefreshCw className="w-8 h-8 text-white" />
+                  <Zap className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-800 mb-3 group-hover:text-teal-600 transition-colors">
                   Scalability
@@ -131,7 +122,7 @@ const WhyChooseUs = () => {
               
               <div className="group bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-blue-200 hover:border-teal-500/50 transition-all duration-500 transform hover:scale-105 shadow-lg hover:shadow-xl">
                 <div className="w-16 h-16 bg-gradient-to-r from-purple-500 to-violet-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                  <Globe className="w-8 h-8 text-white" />
+                  <Headphones className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-800 mb-3 group-hover:text-teal-600 transition-colors">
                   Access to Global Talent
@@ -143,7 +134,7 @@ const WhyChooseUs = () => {
               
               <div className="group bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-blue-200 hover:border-teal-500/50 transition-all duration-500 transform hover:scale-105 shadow-lg hover:shadow-xl">
                 <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-red-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                  <Building className="w-8 h-8 text-white" />
+                  <Shield className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-800 mb-3 group-hover:text-teal-600 transition-colors">
                   Focus on Core Business
@@ -155,7 +146,7 @@ const WhyChooseUs = () => {
               
               <div className="group bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-blue-200 hover:border-teal-500/50 transition-all duration-500 transform hover:scale-105 shadow-lg hover:shadow-xl">
                 <div className="w-16 h-16 bg-gradient-to-r from-teal-500 to-blue-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                  <Phone className="w-8 h-8 text-white" />
+                  <Clock className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-800 mb-3 group-hover:text-teal-600 transition-colors">
                   Enhanced Productivity
@@ -167,7 +158,7 @@ const WhyChooseUs = () => {
               
               <div className="group bg-white/80 backdrop-blur-sm p-8 rounded-2xl border border-blue-200 hover:border-teal-500/50 transition-all duration-500 transform hover:scale-105 shadow-lg hover:shadow-xl">
                 <div className="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-500 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300 shadow-lg">
-                  <Building className="w-8 h-8 text-white" />
+                  <BookOpen className="w-8 h-8 text-white" />
                 </div>
                 <h3 className="text-xl font-semibold text-gray-800 mb-3 group-hover:text-teal-600 transition-colors">
                   Innovation & Future-Readiness

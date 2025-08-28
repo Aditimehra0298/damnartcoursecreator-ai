@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Star, Quote, ChevronLeft, ChevronRight } from 'lucide-react';
 import HeroForm from './HeroForm';
 
 const OurClients = () => {

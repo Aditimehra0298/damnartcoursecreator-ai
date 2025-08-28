@@ -1,4 +1,5 @@
-import { useState } from 'react';
+import React, { useState } from 'react';
+import { Wifi, WifiOff, CheckCircle, XCircle, AlertTriangle } from 'lucide-react';
 import { testConnection, submitToGoogleSheet } from '../utils/formSubmission';
 
 const TestConnection = () => {

@@ -1,4 +1,5 @@
-import { useState, type ChangeEvent, type FormEvent } from 'react';
+import React, { useState, type ChangeEvent, type FormEvent } from 'react';
+import { X, CheckCircle, AlertCircle } from 'lucide-react';
 import { submitToGoogleSheet, saveToLocalStorage } from '../utils/formSubmission';
 
 type HeroFormProps = {

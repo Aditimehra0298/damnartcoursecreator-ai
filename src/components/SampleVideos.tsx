@@ -1,4 +1,5 @@
-import { useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
+import { Play, Pause, Volume2, VolumeX, Maximize2, RotateCcw } from 'lucide-react';
 
 // Add custom CSS for marquee animation
 const marqueeStyle = `

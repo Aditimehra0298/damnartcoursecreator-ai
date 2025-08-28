@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, ChevronDown } from 'lucide-react';
+import HeroForm from './HeroForm';
 
 const Navigation = () => {
   const [isScrolled, setIsScrolled] = useState(false);

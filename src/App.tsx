@@ -1,11 +1,10 @@
-import { useEffect } from 'react';
+import React, { useEffect } from 'react';
 import { Phone } from 'lucide-react';
 import Navigation from './components/Navigation';
 import Hero from './components/Hero';
 import SampleVideos from './components/SampleVideos';
 import About from './components/About';
 import LearningReinvented from './components/LearningReinvented';
-import VideoCreatorTraining from './components/VideoCreatorTraining';
 import Services from './components/Services';
 import OurClients from './components/OurClients';
 import ServiceAssociationModels from './components/ServiceAssociationModels';
@@ -36,7 +35,6 @@ function App() {
       <SampleVideos />
       <About />
       <LearningReinvented />
-      <VideoCreatorTraining />
       <Services />
       <OurClients />
       <ServiceAssociationModels />

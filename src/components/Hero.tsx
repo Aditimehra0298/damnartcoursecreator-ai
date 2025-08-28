@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Play, ArrowRight, CheckCircle, Star, Zap, Shield, Users, Award, Clock, BookOpen } from 'lucide-react';
 import HeroForm from './HeroForm';
 
 const Hero = () => {
@@ -7,22 +8,22 @@ const Hero = () => {
 
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16 sm:pt-20 md:pt-24 lg:pt-28">
-      {/* Background Video */}
-      <div className="absolute inset-0 w-full h-full">
-              <video
-                autoPlay
-                muted
-                loop
-                playsInline
+      {/* Video Background */}
+      <div className="absolute inset-0 z-0">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
           className="w-full h-full object-cover"
-          style={{ zIndex: -1 }}
-              >
-                <source src="https://cdn.pixabay.com/video/2023/04/15/159053-818026314_large.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
+          style={{ filter: 'brightness(0.8)' }}
+        >
+          <source src="https://cdn.pixabay.com/video/2020/08/03/46285-446732353_large.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
         {/* Dark overlay for better text readability */}
-        <div className="absolute inset-0 bg-black bg-opacity-40"></div>
-            </div>
+        <div className="absolute inset-0 bg-black/10"></div>
+      </div>
             
       {/* Content Overlay */}
       <div className="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
@@ -35,8 +36,8 @@ const Hero = () => {
         </div>
       </div>
       
-        <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold bg-gradient-to-r from-blue-500 to-teal-500 bg-clip-text text-transparent mb-6 leading-tight">
-        Building Global Trust in Conformity Assessment Training with AI-Driven Excellence
+                <h1 className="text-4xl sm:text-5xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+          Building Global Trust in Conformity Assessment Training with AI-Driven Excellence
         </h1>
         
         <p className="text-lg sm:text-xl lg:text-2xl text-gray-200 max-w-4xl mx-auto mb-8 leading-relaxed">
